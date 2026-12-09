@@ -569,6 +569,29 @@ a:hover .porthole .glass img,.porthole:hover .glass img{transform:scale(1.18)}
 @media (max-width:900px){.pyt-wrap,.lifeboat-grid{grid-template-columns:1fr}}
 @media (max-width:640px){.more-fn24 li{grid-template-columns:1fr;gap:.1rem}}
 
+
+/* ——— Przekrój okrętu: mapa działów ——— */
+.deckmap{padding-top:clamp(3.5rem,7vw,6rem)}
+.hull{position:relative;margin:4rem 0 0 2.6rem;border:1.5px solid var(--brass);border-radius:24% 14% 14% 24%/50%;background:#08222c;padding:clamp(1.8rem,3vw,2.6rem) 6% clamp(1.8rem,3vw,2.4rem) 9%;box-shadow:inset 0 0 60px rgba(127,240,216,.06),0 20px 50px rgba(0,0,0,.35)}
+.hull .tower{position:absolute;bottom:calc(100% - 2px);left:42%;width:clamp(150px,16vw,220px);height:auto;overflow:visible}
+.hull .tower path{fill:#08222c;stroke:var(--brass);stroke-width:1.5}
+.hull .tower text{font:italic 400 17px var(--serif);fill:var(--brass-soft);letter-spacing:.08em}
+.hull .prop{position:absolute;right:100%;top:50%;width:2.4rem;transform:translateY(-50%);margin-right:2px}
+.hull .prop path{fill:color-mix(in srgb,var(--brass) 40%,transparent);stroke:var(--brass);stroke-width:1.2}
+.rooms{position:relative;display:grid;grid-template-columns:1.25fr 1.4fr 1fr 1.15fr}
+.room{padding:.4rem clamp(.8rem,1.6vw,1.4rem) .6rem}
+.room + .room{border-left:1px dashed color-mix(in srgb,var(--brass) 55%,transparent)}
+.room h3{display:grid;gap:.15rem;font:700 1.15rem/1.2 var(--serif);margin:0 0 .7rem;color:var(--foam)}
+.room h3 span{font:600 .78rem var(--sans);color:var(--brass-soft);letter-spacing:.02em}
+.room ul{list-style:none;margin:0;padding:0;display:grid;gap:.15rem}
+.room a{display:grid;gap:.05rem;padding:.42rem .55rem;margin:0 -.55rem;border-radius:8px;text-decoration:none;transition:background .2s}
+.room a:hover,.room a:focus-visible{background:color-mix(in srgb,var(--glow) 12%,transparent)}
+.room a b{font:600 .98rem var(--sans);color:var(--foam)}
+.room a b::before{content:"";display:inline-block;width:.45rem;height:.45rem;border-radius:50%;background:var(--glow);margin-right:.45rem;vertical-align:.12em;box-shadow:0 0 6px var(--glow)}
+.room a span{font:400 .86rem/1.3 var(--sans);color:var(--foam-dim);padding-left:.9rem}
+@media (max-width:1180px){.rooms{grid-template-columns:1fr 1fr}.room:nth-child(3){border-left:0}.room:nth-child(n+3){border-top:1px dashed color-mix(in srgb,var(--brass) 55%,transparent);padding-top:1rem;margin-top:.6rem}.hull{border-radius:18% 10% 10% 18%/50%}}
+@media (max-width:700px){.room a span{display:none}.room ul{grid-template-columns:1fr 1fr;gap:.1rem .8rem}.hull{padding:0;margin:0;border:0;border-radius:0;background:none;box-shadow:none}.hull .tower,.hull .prop{display:none}.rooms{grid-template-columns:1fr;gap:1rem}.room,.room + .room{border:1px solid color-mix(in srgb,var(--brass) 40%,transparent);border-radius:12px;padding:1rem 1.1rem;margin:0;background:rgba(4,14,21,.5)}}
+
 /* Pasek prototypu – usunąć przy wdrożeniu */
 .proto-bar{position:fixed;left:0;bottom:0;z-index:45;margin:0;white-space:nowrap;font:600 .72rem/1.2 var(--sans);color:#1a1408;background:var(--brass-soft);padding:.3rem .8rem;border-radius:0 6px 0 0;opacity:.92}
 

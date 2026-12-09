@@ -94,16 +94,67 @@
       <div class="below wrap">
         <p class="lead">Od 2005 roku zbieramy relacje świadków UFO, doświadczeń z&nbsp;pogranicza śmierci i&nbsp;zjawisk, o&nbsp;których trudno mówić głośno. Tworzymy ogólnopolskie archiwum tego, co niewyjaśnione.</p>
         <div class="ctas">
-          <a class="btn btn-brass" href="#poklad">Zanurz się</a>
+          <a class="btn btn-brass" href="#przekroj">Zanurz się</a>
           <a class="btn btn-ghost" href="tel:+48601384804">Zgłoś zjawisko: 601&nbsp;384&nbsp;804</a>
         </div>
       </div>
-      <a class="dive" href="#poklad" aria-hidden="true" tabindex="-1">przewiń, aby się zanurzyć</a>
+      <a class="dive" href="#przekroj" aria-hidden="true" tabindex="-1">przewiń, aby się zanurzyć</a>
     </div>
   </section>
 
   <div class="ocean">
     <div class="rays" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+    <!-- 20 m: PRZEKRÓJ OKRĘTU – mapa działów -->
+    <section class="zone deckmap" id="przekroj" data-depth="20" data-zone="Przekrój okrętu" aria-labelledby="h-przekroj">
+      <div class="wrap">
+        <header class="zone-head">
+          <span class="depth-mark">20 m – przekrój okrętu</span>
+          <h2 id="h-przekroj">Co jest na pokładzie</h2>
+          <p>Wszystkie działy fundacji w&nbsp;jednym miejscu. Wybierz przedział, a&nbsp;okręt zabierze cię na właściwą głębokość.</p>
+        </header>
+        <div class="hull">
+          <svg class="tower" viewBox="0 0 220 46" aria-hidden="true"><path d="M0 46 L30 2 L190 2 L220 46"/><text x="110" y="32" text-anchor="middle">Nautilus</text></svg>
+          <svg class="prop" viewBox="0 0 40 90" aria-hidden="true"><path d="M40 45 L4 6 L12 45 L4 84Z"/></svg>
+          <div class="rooms">
+          <div class="room">
+            <h3><span>Czytelnia</span>Teksty fundacji</h3>
+            <ul>
+              <li><a href="#poklad"><b>Artykuły</b><span>Robert Bernatowicz w&nbsp;Egipcie</span></a></li>
+              <li><a href="#dziennik"><b>Dziennik pokładowy</b><span>Msza w&nbsp;Ostrej Bramie</span></a></li>
+              <li><a href="#szalupa"><b>Szalupa ratunkowa</b><span>Dzień 290: Niektóre spotkania rozumiemy po latach</span></a></li>
+              <li><a href="#recenzje"><b>Recenzje FN</b><span>„UFO” (2018)</span></a></li>
+            </ul>
+          </div>
+          <div class="room">
+            <h3><span>Radiostacja</span>Wasze sygnały</h3>
+            <ul>
+              <li><a href="#xxi"><b>XXI Piętro</b><span>„Nagle pojawił się wir…”</span></a></li>
+              <li><a href="#fn24"><b>FN24</b><span>Nagranie UFO nad Suwałkami</span></a></li>
+              <li><a href="#zdjecie-dnia"><b>Zdjęcie dnia</b><span>Nr 1014: Co przeleciało nad domem?</span></a></li>
+              <li><a href="#pytania"><b>Pytania do FN</b><span>„Czy to wiadomość od mamy?”</span></a></li>
+              <li><a href="#echosonda"><b>Echosonda</b><span>Ankieta nr 473 o&nbsp;Wielkiej Piramidzie</span></a></li>
+            </ul>
+          </div>
+          <div class="room">
+            <h3><span>Kabina projekcyjna</span>Oglądaj i&nbsp;słuchaj</h3>
+            <ul>
+              <li><a href="#hd"><b>Nautilus HD</b><span>72 poziomy świadomości</span></a></li>
+              <li><a href="#audycje"><b>Archiwalne audycje</b><span>Radio Zet, Nocne spotkania</span></a></li>
+            </ul>
+          </div>
+          <div class="room">
+            <h3><span>Mostek</span>Badania i&nbsp;archiwum</h3>
+            <ul>
+              <li><a href="#projekty"><b>Projekty fundacji</b><span>Emilcin on-line i&nbsp;4 inne</span></a></li>
+              <li><a href="#mapa"><b>Mapa zjawisk</b><span>Emilcin, Wylatowo, Suwałki</span></a></li>
+              <li><a href="#archiwum"><b>Archiwum</b><span>12 działów, ponad 4000 tekstów</span></a></li>
+            </ul>
+          </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <!-- 50 m: NAJNOWSZE -->
     <section class="zone" id="poklad" data-depth="50" data-zone="Najnowsze z pokładu" aria-labelledby="h-poklad">
@@ -231,7 +282,7 @@
           <p>Teorie Tańculi, odcinek 14. Rozmowa o&nbsp;poziomach świadomości, reinkarnacji i&nbsp;granicach ludzkich możliwości.</p>
           <p class="more-video">Też w&nbsp;Nautilus HD: <a href="https://www.youtube.com/watch?v=66R4eGPjWLk">rozmowa z&nbsp;dr. Manuelem Sansem Segarrą</a></p>
           <a class="btn btn-ghost" href="/filmy">Wszystkie filmy Nautilus HD</a>
-          <div class="audycje">
+          <div class="audycje" id="audycje">
             <h3>Archiwalne audycje FN</h3>
             <ul>
               <li><a href="/audycje/nautilus-radio-zet">Nautilus w&nbsp;Radiu Zet</a></li>
@@ -253,7 +304,7 @@
           <p>Zgłoszenia, które sprawdzamy na bieżąco. Każde zaczyna się od jednego telefonu albo maila.</p>
         </header>
         <div class="reports">
-          <article class="report">
+          <article class="report" id="fn24">
             <div class="viewfinder">
               <img src="img/suwalki-1200.webp" srcset="img/suwalki-640.webp 640w, img/suwalki-1200.webp 1200w" sizes="(max-width: 640px) 100vw, 50vw" width="1200" height="440" alt="Kadr z nagrania: jasny obiekt o nieregularnym kształcie na nocnym niebie nad Suwałkami" loading="lazy">
               <span class="corners" aria-hidden="true"><i></i></span>
@@ -264,7 +315,7 @@
             <h3><a href="/fn24/ufo-nad-suwalkami">„Najdziwniejsze było to, że zmieniał kształt”. Nagranie UFO nad Suwałkami</a></h3>
             <p>Świadek nagrał obiekt kilka lat temu. Odnalazł pliki dopiero po wysłuchaniu audycji z&nbsp;udziałem Roberta Bernatowicza.</p>
           </article>
-          <article class="report">
+          <article class="report" id="zdjecie-dnia">
             <div class="viewfinder">
               <img src="img/zdjecie-dnia-1200.webp" srcset="img/zdjecie-dnia-640.webp 640w, img/zdjecie-dnia-1200.webp 1200w" sizes="(max-width: 640px) 100vw, 50vw" width="1200" height="440" alt="Nocne niebo nad dachami domów, zdjęcie przesłane przez czytelnika" loading="lazy">
               <span class="corners" aria-hidden="true"><i></i></span>
@@ -305,7 +356,7 @@
           <p>Masz własne pytanie? Napisz na <a href="mailto:pytania@nautilus.org.pl">pytania@nautilus.org.pl</a> – odpowiadamy publicznie, bez podawania twoich danych.</p>
         </div>
         </div>
-        <aside class="echo" aria-labelledby="h-echo">
+        <aside class="echo" id="echosonda" aria-labelledby="h-echo">
           <p class="echo-no">Echosonda nr 473</p>
           <h3 id="h-echo">Czy wierzysz, że w&nbsp;Wielkiej Piramidzie można doświadczyć czegoś, czego nie potrafimy jeszcze wyjaśnić?</h3>
           <form class="poll" id="poll">
@@ -347,7 +398,7 @@
             <p>Niektórzy ludzie są z&nbsp;nami przez wiele lat, inni pojawiają się tylko na chwilę. Czasami jednak to właśnie krótkie znajomości zostawiają w&nbsp;nas największy ślad…</p>
           </div>
         </article>
-        <aside class="reviews" aria-labelledby="h-rec">
+        <aside class="reviews" id="recenzje" aria-labelledby="h-rec">
           <h3 id="h-rec">Recenzje FN</h3>
           <ul>
             <li><span class="kind">film</span><a href="/recenzje/ufo-2018">„UFO” (2018) – kiedy ciekawość staje się obsesją, a&nbsp;prawda jest bliżej, niż myślimy</a></li>
@@ -378,7 +429,7 @@
             <li><a href="/projekty/zegar-zaglady">Zegar zagłady</a></li>
           </ul>
         </div>
-        <figure class="xmap">
+        <figure class="xmap" id="mapa">
           {{MAPA}}
           <figcaption>Fragment mapy zjawisk X-Files ze stołu nawigacyjnego. Pełna mapa ma setki punktów. <a href="/mapa-zjawisk">Otwórz mapę zjawisk</a></figcaption>
         </figure>
