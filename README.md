@@ -20,3 +20,15 @@ Stan 09.12.2026 – prototyp strony głównej (statyczny HTML, `index.html` + `f
 - Style/skrypt wspólne: `assets/site.css`, `assets/site.js`.
 - Lighthouse mobile (09.12.2026): Perf 93–100, A11y 100, BP 100 na wszystkich; SEO 66 tylko przez `noindex` prototypu.
 - Decyzja 09.12.2026: docelowa platforma WordPress (motyw własny).
+
+## Wersja 2 – „z duszą” (09.12.2026)
+Po uwadze Przemka („bez życia”) strona przebudowana wokół podróży okrętem w głąb:
+- powierzchnia: nocne niebo z migoczącymi gwiazdami (canvas), Księżyc w bieżącej fazie z odbiciem na wodzie, co kilkanaście sekund przelatuje „nieznane światło” – kliknięcie prowadzi do zgłoszenia;
+- instrumenty okrętu (HUD): mosiężny głębokościomierz ze wskazówką, temperatura i ciśnienie zmieniające się z głębokością, nawigacja po strefach, przycisk „Dźwięk głębin” (WebAudio: szum głębin + ping sonaru, domyślnie wyłączony);
+- morski śnieg i bioluminescencja (canvas, unosi się przy zanurzaniu), promienie światła przy powierzchni;
+- najnowsze artykuły w mosiężnych iluminatorach, zgłoszenia w kadrze kamery (narożniki, REC), XXI Piętro jako listy na papierze ze stemplem, koło sterowe obracające się przy przewijaniu w Dzienniku;
+- archiwum jako sonar – wiązka odsłania działy, kropki i lista podświetlają się nawzajem;
+- meduzy przy pytaniach, na dnie reflektor (podąża za kursorem) odsłania wrak Nautilusa, kotwicę i żabnicę.
+- Zdjęcia: prawdziwe z nautilus.org.pl (img/, WebP). Liczby artykułów w działach na stronie głównej = suma poddziałów z listy kategorii obecnej strony (do weryfikacji).
+- Wszystkie animacje wyłączane przy `prefers-reduced-motion`; pętle działają tylko, gdy element jest na ekranie.
+- Lighthouse mobile: Perf 99–100, A11y 100, BP 100 (SEO 66–69 tylko przez `noindex`).

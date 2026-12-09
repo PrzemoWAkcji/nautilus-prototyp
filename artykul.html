@@ -22,6 +22,8 @@
 <link rel="alternate" type="application/rss+xml" title="Fundacja Nautilus – RSS" href="https://nautilus.org.pl/rss">
 <link rel="preload" href="fonts/bona-nova-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/bona-nova-latin-ext-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/familjen-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/familjen-grotesk-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/site.css">
 <script src="assets/site.js" defer></script>
 
@@ -56,7 +58,7 @@
 </script>
 </head>
 <body>
-<p class="proto-bar" role="note">Prototyp nowej strony (IT TIMING) – to nie jest oficjalna strona Fundacji Nautilus.</p>
+<p class="proto-bar" role="note">Prototyp IT TIMING – nieoficjalna strona</p>
 <a class="skip" href="#tresc">Przejdź do treści</a>
 <div class="read-progress" aria-hidden="true"></div>
 <header class="top top-solid">
@@ -81,16 +83,38 @@
   </div>
 </header>
 
-<nav class="gauge" aria-label="Głębokość lektury – skocz do sekcji">
-  <div class="gauge-read" aria-hidden="true"><b id="depth">0 m</b><span id="zone">Powierzchnia</span></div>
-  <div class="gauge-track"><div class="gauge-needle"></div><ol></ol></div>
-</nav>
-<canvas id="plankton" aria-hidden="true"></canvas>
+<aside class="hud" aria-label="Instrumenty okrętu">
+  <svg class="dial" viewBox="0 0 120 120" aria-hidden="true">
+    <defs>
+      <radialGradient id="bezel" cx="35%" cy="30%"><stop offset="0" stop-color="#f6e2ae"/><stop offset=".55" stop-color="#b8924b"/><stop offset="1" stop-color="#5e4415"/></radialGradient>
+      <radialGradient id="face" cx="50%" cy="40%"><stop offset="0" stop-color="#14323c"/><stop offset="1" stop-color="#050f15"/></radialGradient>
+    </defs>
+    <circle cx="60" cy="60" r="59" fill="url(#bezel)"/>
+    <circle cx="60" cy="60" r="52" fill="url(#face)" stroke="#3b2a0c" stroke-width="1.5"/>
+    <g fill="#5e4415"><circle cx="60" cy="4.5" r="1.6"/><circle cx="115.5" cy="60" r="1.6"/><circle cx="60" cy="115.5" r="1.6"/><circle cx="4.5" cy="60" r="1.6"/><circle cx="99" cy="21" r="1.6"/><circle cx="21" cy="21" r="1.6"/><circle cx="99" cy="99" r="1.6"/><circle cx="21" cy="99" r="1.6"/></g>
+    <g id="ticks"></g>
+    <text x="60" y="103" text-anchor="middle" font-size="6.5" fill="#b6c3c2" font-family="Familjen Grotesk, sans-serif">głębokość, m</text>
+    <g class="needle"><path d="M60 14 L62.4 60 L57.6 60 Z" fill="#ecd49c"/><path d="M60 60 L61.6 72 L58.4 72 Z" fill="#8a6a2c"/></g>
+    <circle cx="60" cy="60" r="4.5" fill="url(#bezel)" stroke="#3b2a0c" stroke-width=".8"/>
+    <ellipse cx="45" cy="34" rx="26" ry="12" fill="#fff" opacity=".06" transform="rotate(-30 45 34)"/>
+  </svg>
+  <div class="readout">
+    <div class="d">Głębokość <b id="depth">0 m</b></div>
+    <div>Temperatura <b id="temp">14 °C</b></div>
+    <div>Ciśnienie <b id="press">1 atm</b></div>
+    <div class="zone-name" id="zone">Powierzchnia</div>
+  </div>
+  <nav aria-label="Skocz do strefy"><ol></ol></nav>
+  <button class="sound" type="button" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 6h3l4-3v10l-4-3H2z" fill="currentColor"/><path d="M11 5.5a3.5 3.5 0 0 1 0 5M12.8 3.6a6 6 0 0 1 0 8.8" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg><span>Dźwięk głębin</span></button>
+</aside>
+<canvas id="marine" aria-hidden="true"></canvas>
+
 
 <main id="tresc">
   <article>
     <header class="page-head" id="naglowek" data-depth="0" data-zone="Nagłówek">
       <svg class="waterline" viewBox="0 0 1600 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0 10 Q 30 4 60 10 T 120 10 T 180 10 T 240 10 T 300 10 T 360 10 T 420 10 T 480 10 T 540 10 T 600 10 T 660 10 T 720 10 T 780 10 T 840 10 T 900 10 T 960 10 T 1020 10 T 1080 10 T 1140 10 T 1200 10 T 1260 10 T 1320 10 T 1380 10 T 1440 10 T 1500 10 T 1560 10 T 1620 10 T 1680 10 T 1740 10" fill="none" stroke="rgba(235,230,216,.45)" stroke-width="1.2"/></svg>
+      <div class="rays" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
       <div class="wrap">
         <nav class="crumbs" aria-label="Okruszki">
           <ol>
@@ -111,13 +135,7 @@
         <div class="article-body">
           <p>Jednym z&nbsp;najważniejszych punktów tej podróży są oczywiście piramidy w&nbsp;Gizie. Trudno przejść obok nich obojętnie. Ich ogrom, historia i&nbsp;zagadki związane z&nbsp;ich powstaniem od wieków pobudzają wyobraźnię. Robert nie ukrywa emocji, jakie towarzyszą mu podczas zbliżania się do piramid.</p>
           <blockquote><p>Są pośrodku niczego. Wokół pustka, pustynia… i&nbsp;nagle te piramidy. Ten widok, kiedy się do nich zbliżamy, jest jednym z&nbsp;tych momentów, których nie zapomnę do końca życia. Coś nie do opisania…</p></blockquote>
-          <figure>
-            <div class="ph" role="img" aria-label="[DO UZUPEŁNIENIA: zdjęcie z wyprawy – piramidy w Gizie]">
-              <svg viewBox="0 0 400 250" aria-hidden="true"><path d="M40 210 L170 70 L300 210 Z M230 210 L310 120 L390 210" fill="none" stroke="#d4b06a" stroke-width="1"/><path d="M0 210 H400" stroke="#ebe6d8" stroke-opacity=".4"/></svg>
-              <span>[zdjęcie z wyprawy]</span>
-            </div>
-            <figcaption>[DO UZUPEŁNIENIA: podpis zdjęcia i autor]</figcaption>
-          </figure>
+          <figure class="article-hero"><img src="img/egipt-640.webp" width="620" height="250" alt="Piramidy w Gizie o zachodzie słońca" loading="lazy"><figcaption>Piramidy w Gizie. [DO UZUPEŁNIENIA: autor zdjęcia]</figcaption></figure>
           <h2>Dwa znaki koła sterowego w&nbsp;tym samym czasie</h2>
           <p>W ostatnich dniach ponownie zetknęliśmy się ze zjawiskiem, które od lat nie przestaje nas intrygować. U&nbsp;dwóch kobiet z&nbsp;Turcji, niezależnie od siebie, pojawiły się na ciele charakterystyczne znaki przypominające koło sterowe. W&nbsp;Fundacji Nautilus od dawna zbieramy podobne relacje. Jesteśmy przekonani, że pojawienie się dwóch takich znaków niemal w&nbsp;tym samym czasie nie jest przypadkiem! Zamierzamy dokładnie przyjrzeć się obu historiom.</p>
           <h2>Eksperyment w&nbsp;Wielkiej Piramidzie</h2>
@@ -158,16 +176,19 @@
       </header>
       <div class="related">
         <article>
+          <div class="porthole" aria-hidden="true"><div class="glass"><img src="img/praga-sq.webp" width="250" height="250" alt="" loading="lazy"></div></div>
           <p class="meta"><time datetime="2026-11-14">14 listopada 2026</time></p>
           <h3><a href="#" data-docelowo="/artykuly/robert-bernatowicz-w-pradze-konferencja-o-ufo">Robert Bernatowicz w&nbsp;Pradze. Międzynarodowa konferencja o&nbsp;UFO</a></h3>
           <p>9. Międzynarodowa Konferencja UFO, Egzopolityki, Historii i&nbsp;Duchowości w&nbsp;Pradze.</p>
         </article>
         <article>
+          <div class="porthole" aria-hidden="true"><div class="glass"><img src="img/hawn-sq.webp" width="250" height="250" alt="" loading="lazy"></div></div>
           <p class="meta">Projekt fundacji</p>
           <h3><a href="#" data-docelowo="/artykuly/tajemnica-znakow-kola-sterowego-na-ludziach">Tajemnica znaków koła sterowego na ludziach</a></h3>
           <p>[DO UZUPEŁNIENIA: zajawka artykułu]</p>
         </article>
         <article>
+          <div class="porthole" aria-hidden="true"><div class="glass"><img src="img/egipt-sq.webp" width="250" height="250" alt="" loading="lazy"></div></div>
           <p class="meta">Archiwum, 19 artykułów</p>
           <h3><a href="#" data-docelowo="/miejsca-x/piramidy">Piramidy. Wszystkie teksty z&nbsp;archiwum</a></h3>
           <p>Od Gizy po mniej znane budowle, których pochodzenie wciąż budzi spory.</p>

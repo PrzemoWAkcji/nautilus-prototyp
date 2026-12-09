@@ -1,0 +1,25 @@
+<aside class="hud" aria-label="Instrumenty okrętu">
+  <svg class="dial" viewBox="0 0 120 120" aria-hidden="true">
+    <defs>
+      <radialGradient id="bezel" cx="35%" cy="30%"><stop offset="0" stop-color="#f6e2ae"/><stop offset=".55" stop-color="#b8924b"/><stop offset="1" stop-color="#5e4415"/></radialGradient>
+      <radialGradient id="face" cx="50%" cy="40%"><stop offset="0" stop-color="#14323c"/><stop offset="1" stop-color="#050f15"/></radialGradient>
+    </defs>
+    <circle cx="60" cy="60" r="59" fill="url(#bezel)"/>
+    <circle cx="60" cy="60" r="52" fill="url(#face)" stroke="#3b2a0c" stroke-width="1.5"/>
+    <g fill="#5e4415"><circle cx="60" cy="4.5" r="1.6"/><circle cx="115.5" cy="60" r="1.6"/><circle cx="60" cy="115.5" r="1.6"/><circle cx="4.5" cy="60" r="1.6"/><circle cx="99" cy="21" r="1.6"/><circle cx="21" cy="21" r="1.6"/><circle cx="99" cy="99" r="1.6"/><circle cx="21" cy="99" r="1.6"/></g>
+    <g id="ticks"></g>
+    <text x="60" y="103" text-anchor="middle" font-size="6.5" fill="#b6c3c2" font-family="Familjen Grotesk, sans-serif">głębokość, m</text>
+    <g class="needle"><path d="M60 14 L62.4 60 L57.6 60 Z" fill="#ecd49c"/><path d="M60 60 L61.6 72 L58.4 72 Z" fill="#8a6a2c"/></g>
+    <circle cx="60" cy="60" r="4.5" fill="url(#bezel)" stroke="#3b2a0c" stroke-width=".8"/>
+    <ellipse cx="45" cy="34" rx="26" ry="12" fill="#fff" opacity=".06" transform="rotate(-30 45 34)"/>
+  </svg>
+  <div class="readout">
+    <div class="d">Głębokość <b id="depth">0 m</b></div>
+    <div>Temperatura <b id="temp">14 °C</b></div>
+    <div>Ciśnienie <b id="press">1 atm</b></div>
+    <div class="zone-name" id="zone">Powierzchnia</div>
+  </div>
+  <nav aria-label="Skocz do strefy"><ol></ol></nav>
+  <button class="sound" type="button" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 6h3l4-3v10l-4-3H2z" fill="currentColor"/><path d="M11 5.5a3.5 3.5 0 0 1 0 5M12.8 3.6a6 6 0 0 1 0 8.8" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg><span>Dźwięk głębin</span></button>
+</aside>
+<canvas id="marine" aria-hidden="true"></canvas>
