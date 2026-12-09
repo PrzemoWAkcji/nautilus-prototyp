@@ -50,13 +50,19 @@ p{margin:0 0 1em}
 
 /* ——— Nagłówek ——— */
 .top{position:absolute;inset:0 0 auto;z-index:20}
-.top .wrap{display:flex;align-items:center;gap:1.5rem;padding-top:1.7rem;padding-bottom:1.1rem;position:relative}
+.top .main-row{display:flex;align-items:center;gap:1.5rem;padding-top:1rem;padding-bottom:1.1rem;position:relative}
+.daybar{border-bottom:1px solid color-mix(in srgb,var(--foam) 10%,transparent);background:rgba(5,12,24,.35)}
+.daybar .wrap{display:flex;align-items:baseline;gap:1.4rem;padding-top:.5rem;padding-bottom:.5rem}
+.daybar .today-date{margin:0;flex:none;font:400 .82rem var(--sans);color:var(--brass-soft)}
+.daybar .today-date time{color:var(--foam)}
+.daybar .quote{margin:0;display:flex;align-items:baseline;gap:.6rem;min-width:0;font:italic 400 .95rem/1.35 var(--serif);color:var(--foam-dim)}
+.daybar .daybar .quote footer{flex:none;font:400 .78rem var(--sans);font-style:normal;color:var(--foam-dim);opacity:.8}
 .brand{display:flex;flex-direction:column;align-items:flex-start;gap:.3rem;text-decoration:none;flex:none}
 .brand .logo{width:clamp(170px,15vw,224px);height:auto;display:block;overflow:visible;filter:drop-shadow(0 1px 0 rgba(0,0,0,.6)) drop-shadow(0 2px 8px rgba(0,0,0,.45))}
 .logo-ufo{fill:var(--glow);transform-box:fill-box;transform-origin:center;transition:transform .9s cubic-bezier(.3,1.4,.5,1),filter .4s}
 .brand:hover .logo-ufo,.brand:focus-visible .logo-ufo{transform:translate(6px,-3px) rotate(-8deg);filter:drop-shadow(0 0 6px var(--glow))}
 .brand small{display:block;font:400 .78rem/1.2 var(--sans);color:var(--foam-dim);letter-spacing:.01em;padding-left:2px}
-.util{position:absolute;top:.35rem;right:var(--gutter);margin:0;display:flex;gap:1.1rem;font:400 .8rem var(--sans)}
+.util{margin:0 0 0 auto;flex:none;display:flex;gap:1.1rem;font:400 .8rem var(--sans)}
 .util a{color:var(--foam-dim);text-decoration:none;display:inline-flex;align-items:center;gap:.35rem}
 .util a:hover{color:var(--brass-soft)}
 .util svg{width:15px;height:15px;transition:transform .8s cubic-bezier(.3,1.4,.5,1)}
@@ -79,7 +85,7 @@ p{margin:0 0 1em}
 .hero{position:relative;min-height:100svh;display:flex;flex-direction:column;isolation:isolate;overflow:hidden}
 .hero-sky{flex:1 0 58svh;position:relative;display:flex;align-items:flex-end;background:radial-gradient(ellipse 80% 70% at 75% 20%,#1d3560 0%,transparent 70%),linear-gradient(180deg,#050c18,var(--night) 40%,var(--sky))}
 #sky{position:absolute;inset:0;width:100%;height:100%;z-index:0}
-.hero .sky{position:relative;z-index:2;padding-top:8rem;padding-bottom:2.4rem}
+.hero .sky{position:relative;z-index:2;padding-top:10.5rem;padding-bottom:2.4rem}
 .hero h1{font-size:clamp(2.5rem,1rem + 5vw,5.6rem);letter-spacing:-.025em;line-height:1}
 .hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
 .hero h1 .ln > span{display:block;animation:rise 1.4s cubic-bezier(.2,.8,.2,1) both}
@@ -391,12 +397,7 @@ a:hover .porthole .glass img,.porthole:hover .glass img{transform:scale(1.18)}
 
 /* ——— Szalupa ratunkowa (10 m) ——— */
 .lifeboat{padding-top:clamp(3rem,6vw,5rem)}
-.lifeboat-wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(2rem,5vw,4.5rem);align-items:center}
-.today-date{font:400 .95rem var(--sans);color:var(--brass-soft);margin:0 0 1rem}
-.quote{margin:0;font:italic 400 clamp(1.35rem,1.1rem + 1vw,1.85rem)/1.4 var(--serif);max-width:28ch}
-.quote p{margin:0}
-.quote footer{font:400 .95rem var(--sans);font-style:normal;color:var(--foam-dim);margin-top:.8rem}
-.lecture{display:grid;grid-template-columns:auto 1fr;gap:1.4rem;align-items:start;background:color-mix(in srgb,var(--paper) 7%,transparent);border:1px solid color-mix(in srgb,var(--paper) 22%,transparent);border-radius:14px;padding:clamp(1.2rem,3vw,1.8rem)}
+.lecture{max-width:52rem;display:grid;grid-template-columns:auto 1fr;gap:1.4rem;align-items:start;background:color-mix(in srgb,var(--paper) 7%,transparent);border:1px solid color-mix(in srgb,var(--paper) 22%,transparent);border-radius:14px;padding:clamp(1.2rem,3vw,1.8rem)}
 .lecture h2{font-size:clamp(1.45rem,1.2rem + 1vw,1.9rem);margin:.2rem 0 .7rem}
 .lecture h2 a{text-decoration:none}
 .lecture h2 a:hover{text-decoration:underline;text-decoration-color:var(--brass);text-underline-offset:.2em}
@@ -460,7 +461,7 @@ a:hover .porthole .glass img,.porthole:hover .glass img{transform:scale(1.18)}
 @media (min-width:1101px){.zone > .wrap{max-width:min(76rem,calc(100vw - 25rem))}}
 
 /* Pasek prototypu – usunąć przy wdrożeniu */
-.proto-bar{position:fixed;left:50%;top:0;transform:translateX(-50%);z-index:45;margin:0;white-space:nowrap;font:600 .72rem/1.2 var(--sans);color:#1a1408;background:var(--brass-soft);padding:.25rem .7rem;border-radius:0 0 6px 6px;opacity:.92}
+.proto-bar{position:fixed;left:0;bottom:0;z-index:45;margin:0;white-space:nowrap;font:600 .72rem/1.2 var(--sans);color:#1a1408;background:var(--brass-soft);padding:.3rem .8rem;border-radius:0 6px 0 0;opacity:.92}
 
 /* ——— Responsywność ——— */
 @media (max-width:1180px){
@@ -487,10 +488,10 @@ a:hover .porthole .glass img,.porthole:hover .glass img{transform:scale(1.18)}
   .menu a:last-child{border:0}
   .util{display:none}
   .m-only{display:block}
-  .top .wrap{padding-top:1.1rem}
-  .lifeboat-wrap,.hd-wrap,.proj-wrap{grid-template-columns:1fr}
+  .hd-wrap,.proj-wrap{grid-template-columns:1fr}
+  .daybar .quote footer{display:none}
   .xmap-canvas{max-width:26rem}
-  .top .wrap{position:relative}
+  .top .main-row{position:relative}
   .news-feature,.floor,.sonar-wrap,.log-wrap,.article-wrap,.form-wrap{grid-template-columns:1fr}
   .news-feature .porthole{max-width:20rem}
   .wheel{position:relative;top:0;max-width:7rem}
@@ -505,9 +506,11 @@ a:hover .porthole .glass img,.porthole:hover .glass img{transform:scale(1.18)}
   .reports{grid-template-columns:1fr}
   .entries li{grid-template-columns:1fr;gap:.9rem}
   .form .row{grid-template-columns:1fr}
-  .moon{top:5.6rem;right:1.2rem;width:74px;font-size:.75rem}
+  .moon{top:9.5rem;right:1.2rem;width:74px;font-size:.75rem}
   .reflection{right:1.2rem;width:74px}
-  .hero .sky{padding-top:11rem}
+  .hero .sky{padding-top:15rem}
+  .daybar .wrap{flex-wrap:wrap;gap:.15rem .8rem}
+  .daybar .quote{font-size:.88rem}
   .foot .wrap{grid-template-columns:1fr}
   .dive{display:none}
   .lecture{grid-template-columns:1fr}

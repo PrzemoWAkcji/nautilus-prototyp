@@ -37,7 +37,7 @@ Po uwadze Przemka („bez życia”) strona przebudowana wokół podróży okrę
 
 - **Logo**: wektorowa rekonstrukcja oryginalnego znaku „Fundacja Nautilus” (z rastra 490 px starej strony, potrace) w `src/_logo.svg`, wstawiana przez `{{LOGO}}`. Talerz UFO to osobna ścieżka `.logo-ufo` i porusza się po najechaniu. Favicon (`favicon.svg`) i `apple-touch-icon.png` zrobione z tego samego znaku. **Przed wdrożeniem trzeba poprosić fundację o oryginalny plik wektorowy.**
 - Przeniesione ze starej strony:
-  - **Szalupa ratunkowa FN** (10 m): codzienny wykład; jest też „Dziś jest…” (data z JS) i cytat dnia.
+  - **Szalupa ratunkowa FN** (10 m): codzienny wykład; a „Dziś jest…” (data z JS) i cytat dnia są w pasku nad nagłówkiem, tak jak na starej stronie.
   - **Nautilus HD** (500 m): film z YouTube wczytywany dopiero po kliknięciu (youtube-nocookie, lokalny kadr). Do tego czasu nic nie trafia do Google, więc RODO jest zachowane.
   - **Projekty fundacji i Mapa zjawisk X-Files** (1800 m). Na podglądzie mapy są Emilcin, Wylatowo, Suwałki i Warszawa. [DO UZUPEŁNIENIA: punkty z pełnej mapy oraz opisy projektów].
   - **Pytania do FN**: ostatnie pytania czytelników i adres pytania@nautilus.org.pl.
