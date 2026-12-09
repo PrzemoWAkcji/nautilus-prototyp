@@ -114,9 +114,10 @@
       const r1 = big ? 40 : 44, r2 = 48;
       s += `<line x1="${60 + r1 * Math.sin(a)}" y1="${60 - r1 * Math.cos(a)}" x2="${60 + r2 * Math.sin(a)}" y2="${60 - r2 * Math.cos(a)}" stroke="${big ? '#ecd49c' : '#8fa3a3'}" stroke-width="${big ? 1.6 : .8}"/>`;
     }
-    [0, 250, 1000, 2250, 4000].forEach(v => {
+    // podziałka w skali pierwiastkowej: 0, 1/16, 1/4, 9/16 i całość maks. głębokości strony
+    [0, 1, 2, 3, 4].map(k => { const v = maxD * k * k / 16; return v >= 1000 ? Math.round(v / 50) * 50 : Math.round(v / 5) * 5; }).forEach(v => {
       const a = (-135 + 270 * scale(v)) * Math.PI / 180;
-      s += `<text x="${60 + 32 * Math.sin(a)}" y="${60 - 32 * Math.cos(a) + 3}" text-anchor="middle" font-size="7" fill="#b6c3c2" font-family="Familjen Grotesk, sans-serif">${v >= 1000 ? v / 1000 + 'k' : v}</text>`;
+      s += `<text x="${60 + 32 * Math.sin(a)}" y="${60 - 32 * Math.cos(a) + 3}" text-anchor="middle" font-size="7" fill="#b6c3c2" font-family="Familjen Grotesk, sans-serif">${v >= 1000 ? +(v / 1000).toFixed(2) + 'k' : v}</text>`;
     });
     ticks.innerHTML = s;
   }
@@ -295,6 +296,20 @@
     yt.replaceChildren(f); yt.classList.add('live');
     const sb = $('.sound[aria-pressed="true"]'); if (sb) sb.click(); // wycisz głębiny, gdy gra film
   });
+
+
+  /* ——— Filtr działów na liście artykułów ——— */
+  const chips = $$('.chip[data-filter]');
+  if (chips.length) {
+    const note = $('#filter-note');
+    chips.forEach(ch => ch.addEventListener('click', () => {
+      const f = ch.dataset.filter;
+      chips.forEach(c => c.setAttribute('aria-pressed', c === ch));
+      let n = 0;
+      $$('#cards .card').forEach(card => { const show = f === 'all' || card.dataset.cat === f; card.hidden = !show; n += show; });
+      note.textContent = f === 'all' ? '' : `Pokazano ${n} z tej strony. W pełnym archiwum dział ma znacznie więcej tekstów.`;
+    }));
+  }
 
   /* ——— Kopiowanie numeru konta / linku ——— */
   $$('.copy-btn').forEach(btn => btn.addEventListener('click', async () => {

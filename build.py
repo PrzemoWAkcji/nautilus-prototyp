@@ -13,7 +13,7 @@ part['logo'] = (src / '_logo.svg').read_text()
 mapa = (src / '_mapa.svg').read_text()
 LINKS = {
     '/': 'index.html',
-    '/artykuly': 'archiwum-ufo.html',
+    '/artykuly': 'artykuly.html',
     '/ufo': 'archiwum-ufo.html',
     '/xxi-pietro': 'xxi-pietro.html',
     '/zglos-zjawisko': 'xxi-pietro.html#formularz',
