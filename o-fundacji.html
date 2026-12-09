@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<title>O Fundacji Nautilus – misja, zarząd i dane rejestrowe</title>
+<meta name="description" content="Fundacja Nautilus od 2005 roku bada zjawiska niewyjaśnione i tworzy ogólnopolskie archiwum relacji. Poznaj misję, zarząd i dowiedz się, jak wesprzeć badania.">
+<link rel="canonical" href="https://nautilus.org.pl/o-fundacji">
+<meta property="og:title" content="O Fundacji Nautilus">
+<meta property="og:description" content="Misja, zarząd, dane rejestrowe i wsparcie fundacji.">
+<meta property="og:url" content="https://nautilus.org.pl/o-fundacji">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><!-- PROTOTYP: usunąć przy wdrożeniu -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:site_name" content="Fundacja Nautilus">
+<meta property="og:image" content="https://nautilus.org.pl/og-nautilus.jpg"><!-- [DO UZUPEŁNIENIA: grafika 1200×630] -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@FNAUTILUS">
+<meta name="theme-color" content="#14263a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314263a'/%3E%3Cpath d='M16 16m0-2a2 2 0 1 1-2 2a4 4 0 0 1 4-4a6 6 0 0 1 6 6a8 8 0 0 1-8 8a10 10 0 0 1-10-10a12 12 0 0 1 12-12' fill='none' stroke='%23d4b06a' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="alternate" type="application/rss+xml" title="Fundacja Nautilus – RSS" href="https://nautilus.org.pl/rss">
+<link rel="preload" href="fonts/bona-nova-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/bona-nova-latin-ext-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "AboutPage",
+      "name": "O Fundacji Nautilus",
+      "url": "https://nautilus.org.pl/o-fundacji",
+      "inLanguage": "pl-PL",
+      "mainEntity": {"@id": "https://nautilus.org.pl/#fundacja"}
+    },
+    {
+      "@type": "NGO",
+      "@id": "https://nautilus.org.pl/#fundacja",
+      "name": "Fundacja Nautilus",
+      "foundingDate": "2005",
+      "url": "https://nautilus.org.pl/",
+      "address": {"@type": "PostalAddress", "streetAddress": "ul. Kąkolowa 12", "postalCode": "04-848", "addressLocality": "Warszawa", "addressCountry": "PL"},
+      "identifier": [
+        {"@type": "PropertyValue", "propertyID": "KRS", "value": "0000245086"},
+        {"@type": "PropertyValue", "propertyID": "REGON", "value": "140335410"}
+      ],
+      "employee": {"@type": "Person", "name": "Robert Bernatowicz", "jobTitle": "Prezes Zarządu"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Strona główna", "item": "https://nautilus.org.pl/"},
+        {"@type": "ListItem", "position": 2, "name": "O fundacji"}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<p class="proto-bar" role="note">Prototyp nowej strony (IT TIMING) – to nie jest oficjalna strona Fundacji Nautilus.</p>
+<a class="skip" href="#tresc">Przejdź do treści</a>
+<header class="top top-solid">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 34 34" aria-hidden="true"><path d="M17 17m0-2a2 2 0 1 1-2 2a4 4 0 0 1 4-4a6 6 0 0 1 6 6a8 8 0 0 1-8 8a10 10 0 0 1-10-10a12 12 0 0 1 12-12a14 14 0 0 1 14 14" fill="none" stroke="#d4b06a" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <span>Nautilus<small>Fundacja badająca zjawiska niewyjaśnione</small></span>
+    </a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav aria-label="Główna nawigacja">
+      <div class="menu" id="menu">
+        <a href="archiwum-ufo.html">Artykuły</a>
+        <a href="xxi-pietro.html">Historie czytelników</a>
+        <a href="#" data-docelowo="/dziennik-pokladowy">Dziennik pokładowy</a>
+        <a href="#" data-docelowo="/filmy">Filmy</a>
+        <a href="#" data-docelowo="/projekty">Projekty</a>
+        <a href="o-fundacji.html" aria-current="page">O fundacji</a>
+        <a href="#" data-docelowo="/kontakt">Kontakt</a>
+      </div>
+    </nav>
+    <a class="btn btn-brass" href="xxi-pietro.html#formularz">Zgłoś zjawisko</a>
+  </div>
+</header>
+
+<nav class="gauge" aria-label="Głębokość – skocz do sekcji">
+  <div class="gauge-read" aria-hidden="true"><b id="depth">0 m</b><span id="zone">Powierzchnia</span></div>
+  <div class="gauge-track"><div class="gauge-needle"></div><ol></ol></div>
+</nav>
+<canvas id="plankton" aria-hidden="true"></canvas>
+
+<main id="tresc">
+  <header class="page-head" id="naglowek" data-depth="0" data-zone="O fundacji">
+    <svg class="waterline" viewBox="0 0 1600 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0 10 Q 30 4 60 10 T 120 10 T 180 10 T 240 10 T 300 10 T 360 10 T 420 10 T 480 10 T 540 10 T 600 10 T 660 10 T 720 10 T 780 10 T 840 10 T 900 10 T 960 10 T 1020 10 T 1080 10 T 1140 10 T 1200 10 T 1260 10 T 1320 10 T 1380 10 T 1440 10 T 1500 10 T 1560 10 T 1620 10 T 1680 10 T 1740 10" fill="none" stroke="rgba(235,230,216,.45)" stroke-width="1.2"/></svg>
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Okruszki">
+        <ol><li><a href="index.html">Strona główna</a></li><li><span aria-current="page">O fundacji</span></li></ol>
+      </nav>
+      <h1>Fundacja Nautilus. Pytamy o&nbsp;to, czego nauka jeszcze nie wyjaśniła</h1>
+      <p class="lead">Od 2005 roku badamy zjawiska niewyjaśnione i&nbsp;tworzymy ogólnopolskie archiwum relacji świadków. Szukamy odpowiedzi na pytania, które człowiek powinien zadać sobie choć raz w&nbsp;życiu.</p>
+    </div>
+  </header>
+
+  <section class="zone" id="misja" data-depth="200" data-zone="Misja" aria-labelledby="h-misja" style="background:linear-gradient(180deg,var(--twilight),var(--midnight))">
+    <div class="wrap prose">
+      <h2 id="h-misja" style="margin-top:0">Misja</h2>
+      <p>Jaki jest cel ludzkiego życia? Czy jest życie po śmierci? Czy Ziemię odwiedzają obce cywilizacje, a&nbsp;jeśli tak – dlaczego się z&nbsp;nami nie kontaktują? Fundacja powstała, bo takie pytania wymagają instytucji, która działa publicznie i&nbsp;może zbierać relacje z&nbsp;całej Polski.</p>
+      <p>Celem fundacji jest zgłębianie prawdy o&nbsp;człowieku i&nbsp;otaczającym go świecie w&nbsp;oparciu o&nbsp;istniejącą wiedzę, ludzkie doświadczenia i&nbsp;zjawiska, których nauka dotąd nie wyjaśniła – od jasnowidzenia po pochodzenie ludzkiej cywilizacji.</p>
+      <blockquote class="pull"><p>Ważne jest, by nigdy nie przestać pytać. Ciekawość nie istnieje bez przyczyny.</p><cite>Albert Einstein, motto fundacji</cite></blockquote>
+      <h2>Co robimy</h2>
+      <ul>
+        <li>prowadzimy prace badawcze, oświatowe i&nbsp;programy naukowe,</li>
+        <li>organizujemy spotkania, konferencje i&nbsp;sympozja,</li>
+        <li>wymieniamy informacje z&nbsp;podobnymi organizacjami na świecie,</li>
+        <li>upowszechniamy wyniki badań we wszystkich mediach,</li>
+        <li>tworzymy archiwum zjawisk niewyjaśnionych i&nbsp;tajemnic ludzkiej egzystencji,</li>
+        <li>wydajemy broszury tematyczne i&nbsp;prowadzimy działania popularyzatorskie.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="zone" id="okret" data-depth="1000" data-zone="Okręt drogowy" aria-labelledby="h-okret" style="background:linear-gradient(180deg,var(--midnight),#0a1d27)">
+    <div class="wrap prose">
+      <span class="depth-mark">1000 m – z&nbsp;dziennika załogi</span>
+      <h2 id="h-okret" style="margin-top:.9rem">Okręt drogowy Nautilusa</h2>
+      <p>Historia pojazdu fundacji jest w&nbsp;naszym zespole wręcz legendarna. Jeden z&nbsp;naszych kolegów przejeżdżał obok komisu samochodowego i&nbsp;dostrzegł wóz kempingowy inny niż wszystko, co jeździ po polskich drogach: potężny, zadbany, z&nbsp;wnętrzem urządzonym jak kajuty jachtu. Wszedł na pokład, rozejrzał się i&nbsp;powiedział: „To będzie okręt drogowy Nautilusa!”.</p>
+      <p>Dwa tygodnie później ekipa po raz pierwszy ruszyła nim w&nbsp;trasę w&nbsp;poszukiwaniu zjawisk niewyjaśnionych. Każdy, kto choć raz nim jechał, wie, że to niezapomniane przeżycie.</p>
+      <div class="ph" role="img" aria-label="[DO UZUPEŁNIENIA: zdjęcie lub film o pojeździe fundacji]" style="margin-top:1.6rem"><span>[zdjęcie lub film: „okręt z&nbsp;banderą N”]</span></div>
+    </div>
+  </section>
+
+  <section class="zone" id="zarzad" data-depth="2500" data-zone="Zarząd i dane" aria-labelledby="h-zarzad" style="background:linear-gradient(180deg,#0a1d27,var(--abyss))">
+    <div class="wrap floor">
+      <div class="prose">
+        <h2 id="h-zarzad" style="margin-top:0">Zarząd i&nbsp;rada</h2>
+        <p><strong>Robert Bernatowicz</strong> – prezes zarządu. Dziennikarz, politolog i&nbsp;wieloletni badacz zjawisk niewyjaśnionych, kieruje fundacją od jej rejestracji w&nbsp;2005 roku.</p>
+        <p>Rada Fundacji (organ nadzoru): Joanna Żółtowska, Łukasz Bartecki, Piotr Jaskulski.</p>
+        <h2>Dane rejestrowe</h2>
+        <dl class="facts">
+          <dt>Nazwa</dt><dd>Fundacja NAUTILUS</dd>
+          <dt>KRS</dt><dd>0000245086</dd>
+          <dt>REGON</dt><dd>140335410</dd>
+          <dt>Siedziba</dt><dd>ul. Kąkolowa 12, 04-848 Warszawa</dd>
+          <dt>Korespondencja</dt><dd>skr. poczt. 221, 00-950 Warszawa 1</dd>
+          <dt>E-mail</dt><dd><a href="mailto:nautilus@nautilus.org.pl">nautilus@nautilus.org.pl</a></dd>
+        </dl>
+      </div>
+      <aside class="support" aria-labelledby="h-wsparcie" data-depth="3000" data-zone="Wsparcie" id="wsparcie">
+        <h3 id="h-wsparcie">Wesprzyj badania fundacji</h3>
+        <p>Darowizny pozwalają nam jeździć na miejsca zdarzeń, rozmawiać ze świadkami i&nbsp;utrzymywać archiwum.</p>
+        <p class="iban">84 2030 0045 1110 0000 0383 2130</p>
+        <button class="copy-btn" type="button" data-copy="84203000451110000003832130">Kopiuj numer konta</button>
+        <p>Tytuł przelewu: „Darowizna dla fundacji”. Darowiznę odliczysz od dochodu (do 6% – osoby fizyczne, do 10% – osoby prawne). Fundacja nie ma statusu OPP, więc nie może otrzymać 1,5% podatku.</p>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <p><strong>Fundacja NAUTILUS</strong><br>ul. Kąkolowa 12, 04-848 Warszawa<br>KRS 0000245086, REGON 140335410<br>Prezes Zarządu: Robert Bernatowicz</p>
+    </div>
+    <nav aria-label="Serwis">
+      <ul><li><a href="o-fundacji.html">O fundacji</a></li><li><a href="#" data-docelowo="/zaloga">Załoga</a></li><li><a href="#" data-docelowo="/filmy">Filmy i&nbsp;Nautilus HD</a></li><li><a href="#" data-docelowo="/recenzje">Recenzje</a></li><li><a href="#" data-docelowo="/szalupa-ratunkowa">Szalupa ratunkowa</a></li></ul>
+    </nav>
+    <nav aria-label="Media społecznościowe">
+      <ul><li><a href="https://www.youtube.com/user/NautilusFundacja" rel="me">YouTube</a></li><li><a href="https://www.facebook.com/BazaFN" rel="me">Facebook</a></li><li><a href="https://www.instagram.com/fundacja_nautilus" rel="me">Instagram</a></li><li><a href="https://tiktok.com/@fundacjanautilus" rel="me">TikTok</a></li><li><a href="https://nautilus.org.pl/rss">RSS</a></li></ul>
+    </nav>
+    <p class="legal">© 2026 Fundacja Nautilus. <a href="#" data-docelowo="/regulamin">Regulamin</a>, <a href="#" data-docelowo="/polityka-prywatnosci">Polityka prywatności</a>, <a href="#" data-docelowo="/cookies">Ustawienia cookies</a>.</p>
+  </div>
+</footer>
+</body>
+</html>
