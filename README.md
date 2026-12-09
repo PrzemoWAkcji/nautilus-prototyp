@@ -32,3 +32,15 @@ Po uwadze Przemka („bez życia”) strona przebudowana wokół podróży okrę
 - Zdjęcia: prawdziwe z nautilus.org.pl (img/, WebP). Liczby artykułów w działach na stronie głównej = suma poddziałów z listy kategorii obecnej strony (do weryfikacji).
 - Wszystkie animacje wyłączane przy `prefers-reduced-motion`; pętle działają tylko, gdy element jest na ekranie.
 - Lighthouse mobile: Perf 99–100, A11y 100, BP 100 (SEO 66–69 tylko przez `noindex`).
+
+## v3 (09.12.2026): oryginalne logo i elementy ze starej strony
+
+- **Logo**: wektorowa rekonstrukcja oryginalnego znaku „Fundacja Nautilus” (z rastra 490 px starej strony, potrace) w `src/_logo.svg`, wstawiana przez `{{LOGO}}`. Talerz UFO to osobna ścieżka `.logo-ufo` i porusza się po najechaniu. Favicon (`favicon.svg`) i `apple-touch-icon.png` zrobione z tego samego znaku. **Przed wdrożeniem trzeba poprosić fundację o oryginalny plik wektorowy.**
+- Przeniesione ze starej strony:
+  - **Szalupa ratunkowa FN** (10 m): codzienny wykład; jest też „Dziś jest…” (data z JS) i cytat dnia.
+  - **Nautilus HD** (500 m): film z YouTube wczytywany dopiero po kliknięciu (youtube-nocookie, lokalny kadr). Do tego czasu nic nie trafia do Google, więc RODO jest zachowane.
+  - **Projekty fundacji i Mapa zjawisk X-Files** (1800 m). Na podglądzie mapy są Emilcin, Wylatowo, Suwałki i Warszawa. [DO UZUPEŁNIENIA: punkty z pełnej mapy oraz opisy projektów].
+  - **Pytania do FN**: ostatnie pytania czytelników i adres pytania@nautilus.org.pl.
+  - „**Zapamiętajcie ten numer!**” pod numerem telefonu.
+  - W nagłówku: **Wejście na pokład** (logowanie) i link **English**.
+- Lighthouse mobile, strona główna: Perf 98, A11y 100, BP 100. SEO 69 wynika tylko z noindex prototypu.

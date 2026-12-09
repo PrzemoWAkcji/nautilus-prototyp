@@ -5,6 +5,7 @@ import pathlib, re
 root = pathlib.Path(__file__).parent
 src = root / 'src'
 part = {n: (src / f'_{n}.html').read_text() for n in ('header', 'footer', 'head', 'hud')}
+part['logo'] = (src / '_logo.svg').read_text()
 LINKS = {
     '/': 'index.html',
     '/artykuly': 'archiwum-ufo.html',
@@ -18,6 +19,7 @@ for f in sorted(src.glob('[!_]*.html')):
     s = f.read_text()
     s = re.sub(r'<nav class="gauge".*?</nav>\s*<canvas id="plankton"[^>]*></canvas>', '{{HUD}}', s, flags=re.S)
     s = s.replace('{{HUD}}', part['hud'])
+    s = s.replace('{{HEADER}}', part['header']).replace('{{LOGO}}', part['logo'])
     s = s.replace('{{HEAD}}', part['head']).replace('{{HEADER}}', part['header']).replace('{{FOOTER}}', part['footer'])
     s = s.replace('<body>\n', '<body>\n<p class="proto-bar" role="note">Prototyp IT TIMING – nieoficjalna strona</p>\n', 1)
     s = s.replace('{{OGTYPE}}', 'article' if f.name == 'artykul.html' else 'website')

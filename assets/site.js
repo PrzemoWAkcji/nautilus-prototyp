@@ -63,7 +63,7 @@
       ctx.globalAlpha = 1;
     };
     const loop = t => { draw(t); raf = requestAnimationFrame(loop); };
-    size(); addEventListener('resize', size);
+    requestAnimationFrame(size); addEventListener('resize', size);
     if (!reduce) whenVisible(sky, () => { if (!raf) raf = requestAnimationFrame(loop); }, () => { cancelAnimationFrame(raf); raf = 0; });
 
     /* Nieznane światło przelatuje co kilkanaście sekund – kliknięcie prowadzi do zgłoszenia */
@@ -276,6 +276,25 @@
   });
 
   update();
+
+
+  /* ——— Dziś jest… ——— */
+  const today = $('#today');
+  if (today) {
+    const d = new Date();
+    today.textContent = d.toLocaleDateString('pl-PL', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+    today.dateTime = d.toISOString().slice(0, 10);
+  }
+
+  /* ——— Film z YouTube wczytywany dopiero po kliknięciu (bez ciasteczek przed zgodą) ——— */
+  const yt = $('#yt');
+  yt?.querySelector('.play').addEventListener('click', () => {
+    const f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + yt.dataset.id + '?autoplay=1&rel=0';
+    f.title = yt.dataset.title; f.allow = 'autoplay; encrypted-media; picture-in-picture'; f.allowFullscreen = true;
+    yt.replaceChildren(f); yt.classList.add('live');
+    const sb = $('.sound[aria-pressed="true"]'); if (sb) sb.click(); // wycisz głębiny, gdy gra film
+  });
 
   /* ——— Kopiowanie numeru konta / linku ——— */
   $$('.copy-btn').forEach(btn => btn.addEventListener('click', async () => {
