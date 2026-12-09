@@ -5,6 +5,10 @@ import pathlib, re
 root = pathlib.Path(__file__).parent
 src = root / 'src'
 part = {n: (src / f'_{n}.html').read_text() for n in ('header', 'footer', 'head', 'hud')}
+import hashlib
+def ver(f): return hashlib.md5((root_dir / f).read_bytes()).hexdigest()[:8]
+root_dir = src.parent
+part['head'] = part['head'].replace('assets/site.css"', f'assets/site.css?v={ver("assets/site.css")}"').replace('assets/site.js"', f'assets/site.js?v={ver("assets/site.js")}"')
 part['logo'] = (src / '_logo.svg').read_text()
 LINKS = {
     '/': 'index.html',
