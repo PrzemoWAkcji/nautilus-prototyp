@@ -67,3 +67,4 @@ Po uwadze Przemka („bez życia”) strona przebudowana wokół podróży okrę
   - Mostek: Projekty, Mapa zjawisk, Archiwum
 
   Przy każdym dziale jest najnowszy wpis i skok do sekcji. Na telefonie przedziały są zwartymi kartami. Przycisk „Zanurz się” prowadzi teraz do przekroju.
+- **Menu „Działy”** (09.12.2026) na każdej podstronie: rozwijany panel z tymi samymi 4 przedziałami co przekrój okrętu. Zamyka się przez Esc, kliknięcie obok lub wybór linku, a na telefonie rozwija się w menu. Główne menu skrócone do: Działy, Artykuły, Historie czytelników, Filmy, O fundacji, Kontakt. W prototypie działy bez własnej podstrony prowadzą do swojej sekcji na stronie głównej (mapowanie w `build.py`).

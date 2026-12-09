@@ -592,6 +592,34 @@ a:hover .porthole .glass img,.porthole:hover .glass img{transform:scale(1.18)}
 @media (max-width:1180px){.rooms{grid-template-columns:1fr 1fr}.room:nth-child(3){border-left:0}.room:nth-child(n+3){border-top:1px dashed color-mix(in srgb,var(--brass) 55%,transparent);padding-top:1rem;margin-top:.6rem}.hull{border-radius:18% 10% 10% 18%/50%}}
 @media (max-width:700px){.room a span{display:none}.room ul{grid-template-columns:1fr 1fr;gap:.1rem .8rem}.hull{padding:0;margin:0;border:0;border-radius:0;background:none;box-shadow:none}.hull .tower,.hull .prop{display:none}.rooms{grid-template-columns:1fr;gap:1rem}.room,.room + .room{border:1px solid color-mix(in srgb,var(--brass) 40%,transparent);border-radius:12px;padding:1rem 1.1rem;margin:0;background:rgba(4,14,21,.5)}}
 
+
+/* ——— Menu „Działy” ——— */
+.dz{position:static}
+.dz-btn{display:inline-flex;align-items:center;gap:.4rem;background:none;border:0;color:inherit;font:inherit;padding:.3rem 0;cursor:pointer}
+.dz-btn svg{width:.7rem;transition:transform .25s}
+.dz-btn[aria-expanded="true"]{color:var(--brass-soft)}
+.dz-btn[aria-expanded="true"] svg{transform:rotate(180deg)}
+.dz-panel{position:absolute;left:var(--gutter);right:var(--gutter);top:calc(100% - .2rem);z-index:40;display:grid;grid-template-columns:1.1fr 1.2fr 1fr 1.1fr;gap:0;padding:2.4rem 2rem 1.6rem;background:#0b1a26;border:1px solid color-mix(in srgb,var(--brass) 55%,transparent);border-radius:14px;box-shadow:0 24px 60px rgba(0,0,0,.55);animation:dzin .22s ease-out}
+.dz-panel[hidden]{display:none}
+@keyframes dzin{from{opacity:0;transform:translateY(-6px)}}
+.dz-sub{position:absolute;left:2rem;top:.7rem;width:4.5rem;color:var(--brass)}
+.dz-room{padding:0 1.2rem}
+.dz-room + .dz-room{border-left:1px dashed color-mix(in srgb,var(--brass) 45%,transparent)}
+.dz-h{display:grid;gap:.1rem;margin:0 0 .6rem;font:700 1.05rem/1.2 var(--serif);color:var(--foam)}
+.dz-h span{font:600 .75rem var(--sans);color:var(--brass-soft)}
+.dz-room ul{list-style:none;margin:0;padding:0}
+.menu .dz-room a{display:block;padding:.35rem 0;font:400 .95rem var(--sans);text-decoration:none}
+.dz-room a::after{display:none}
+.dz-room a:hover{color:var(--glow)}
+@media (max-width:900px){
+  .dz-btn{width:100%;justify-content:space-between;padding:.75rem 0;border-bottom:1px solid color-mix(in srgb,var(--foam) 10%,transparent)}
+  .dz-panel{position:static;grid-template-columns:1fr 1fr;padding:.8rem 0 .4rem;background:none;border:0;box-shadow:none;border-radius:0;gap:.8rem 0}
+  .dz-sub{display:none}
+  .dz-room{padding:0 .8rem 0 0}
+  .dz-room + .dz-room{border:0}
+  .menu .dz-room a{padding:.3rem 0;border:0}
+}
+
 /* Pasek prototypu – usunąć przy wdrożeniu */
 .proto-bar{position:fixed;left:0;bottom:0;z-index:45;margin:0;white-space:nowrap;font:600 .72rem/1.2 var(--sans);color:#1a1408;background:var(--brass-soft);padding:.3rem .8rem;border-radius:0 6px 0 0;opacity:.92}
 

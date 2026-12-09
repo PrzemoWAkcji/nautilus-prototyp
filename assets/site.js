@@ -15,6 +15,16 @@
   const toggle = $('.menu-toggle'), menu = $('#menu');
   toggle?.addEventListener('click', () => { const o = menu.classList.toggle('open'); toggle.setAttribute('aria-expanded', o); });
 
+  /* ——— Rozwijane „Działy” ——— */
+  const dzBtn = $('.dz-btn'), dzPanel = $('#dzialy');
+  if (dzBtn && dzPanel) {
+    const setDz = o => { dzBtn.setAttribute('aria-expanded', o); dzPanel.hidden = !o; };
+    dzBtn.addEventListener('click', e => { e.stopPropagation(); setDz(dzPanel.hidden); });
+    document.addEventListener('click', e => { if (!dzPanel.hidden && !e.target.closest('.dz')) setDz(false); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && !dzPanel.hidden) { setDz(false); dzBtn.focus(); } });
+    $$('a', dzPanel).forEach(a => a.addEventListener('click', () => { setDz(false); menu?.classList.remove('open'); toggle?.setAttribute('aria-expanded', false); }));
+  }
+
   /* ——— Księżyc w bieżącej fazie (bez API) ——— */
   const moonLit = $('#moon-lit');
   let illum = .5;

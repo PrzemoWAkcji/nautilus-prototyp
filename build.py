@@ -18,6 +18,10 @@ LINKS = {
     '/xxi-pietro': 'xxi-pietro.html',
     '/zglos-zjawisko': 'xxi-pietro.html#formularz',
     '/o-fundacji': 'o-fundacji.html',
+    # działy bez własnej podstrony w prototypie -> sekcja na stronie głównej
+    '/dziennik-pokladowy': 'index.html#dziennik', '/szalupa-ratunkowa': 'index.html#szalupa', '/recenzje': 'index.html#recenzje',
+    '/fn24': 'index.html#fn24', '/zdjecie-dnia': 'index.html#zdjecie-dnia', '/pytania-do-fn': 'index.html#pytania', '/echosonda': 'index.html#echosonda',
+    '/filmy': 'index.html#hd', '/audycje': 'index.html#audycje', '/projekty': 'index.html#projekty', '/mapa-zjawisk': 'index.html#mapa', '/archiwum': 'index.html#archiwum',
     '/artykuly/robert-bernatowicz-w-egipcie-eksperyment-telepatyczny': 'artykul.html',
 }
 for f in sorted(src.glob('[!_]*.html')):
@@ -38,6 +42,13 @@ for f in sorted(src.glob('[!_]*.html')):
         return 'href="#" data-docelowo="%s"' % url   # podstrony spoza prototypu
     s = re.sub(r'href="(/[^"]*)"', fix, s)
     # zaznacz bieżącą pozycję menu
-    s = re.sub(r'(<div class="menu" id="menu">.*?</div>)', lambda m: m.group(1).replace(f'href="{f.name}"', f'href="{f.name}" aria-current="page"'), s, flags=re.S)
+    def cur(m):
+        x = m.group(1)
+        # zaznacz tylko linki najwyższego poziomu (nie te w panelu Działy)
+        head, sep, tail = x.partition('<div class="dz-panel"')
+        pan, sep2, rest = tail.partition('</div>\n        </div>')
+        rest = rest.replace(f'href="{f.name}"', f'href="{f.name}" aria-current="page"', 1)
+        return head + sep + pan + sep2 + rest
+    s = re.sub(r'(<div class="menu" id="menu">.*?</nav>)', cur, s, flags=re.S)
     (root / f.name).write_text(s)
     print('zbudowano', f.name)

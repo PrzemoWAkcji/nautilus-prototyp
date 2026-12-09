@@ -25,8 +25,8 @@
 <link rel="preload" href="fonts/bona-nova-latin-ext-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/familjen-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/familjen-grotesk-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=dd89daf5">
-<script src="assets/site.js?v=44abb736" defer></script>
+<link rel="stylesheet" href="assets/site.css?v=9ca7c9d7">
+<script src="assets/site.js?v=2c3ac3bb" defer></script>
 
 <script type="application/ld+json">
 {
@@ -101,11 +101,31 @@
     <button class="menu-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
     <nav aria-label="Główna nawigacja">
       <div class="menu" id="menu">
+        <div class="dz">
+          <button class="dz-btn" type="button" aria-expanded="false" aria-controls="dzialy">Działy<svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5 6 6.5 11 1.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+          <div class="dz-panel" id="dzialy" hidden>
+            <svg class="dz-sub" viewBox="0 0 120 30" aria-hidden="true"><path d="M8 15 C8 6 18 4 30 4 H96 C108 4 116 9 118 15 C116 21 108 26 96 26 H30 C18 26 8 24 8 15Z M44 4 L48 0 H62 L66 4" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M8 15 L2 10 L3 15 L2 20Z" fill="currentColor"/></svg>
+            <div class="dz-room">
+              <p class="dz-h"><span>Czytelnia</span>Teksty fundacji</p>
+              <ul><li><a href="artykuly.html">Artykuły</a></li><li><a href="index.html#dziennik">Dziennik pokładowy</a></li><li><a href="index.html#szalupa">Szalupa ratunkowa</a></li><li><a href="index.html#recenzje">Recenzje FN</a></li></ul>
+            </div>
+            <div class="dz-room">
+              <p class="dz-h"><span>Radiostacja</span>Wasze sygnały</p>
+              <ul><li><a href="xxi-pietro.html">XXI Piętro</a></li><li><a href="index.html#fn24">FN24</a></li><li><a href="index.html#zdjecie-dnia">Zdjęcie dnia</a></li><li><a href="index.html#pytania">Pytania do FN</a></li><li><a href="index.html#echosonda">Echosonda</a></li></ul>
+            </div>
+            <div class="dz-room">
+              <p class="dz-h"><span>Kabina projekcyjna</span>Oglądaj i&nbsp;słuchaj</p>
+              <ul><li><a href="index.html#hd">Nautilus HD</a></li><li><a href="index.html#audycje">Archiwalne audycje</a></li></ul>
+            </div>
+            <div class="dz-room">
+              <p class="dz-h"><span>Mostek</span>Badania i&nbsp;archiwum</p>
+              <ul><li><a href="index.html#projekty">Projekty fundacji</a></li><li><a href="index.html#mapa">Mapa zjawisk</a></li><li><a href="index.html#archiwum">Archiwum działów</a></li></ul>
+            </div>
+          </div>
+        </div>
         <a href="artykuly.html">Artykuły</a>
         <a href="xxi-pietro.html">Historie czytelników</a>
-        <a href="#" data-docelowo="/dziennik-pokladowy">Dziennik pokładowy</a>
-        <a href="#" data-docelowo="/filmy">Filmy</a>
-        <a href="#" data-docelowo="/projekty">Projekty</a>
+        <a href="index.html#hd">Filmy</a>
         <a href="o-fundacji.html">O fundacji</a>
         <a href="#" data-docelowo="/kontakt">Kontakt</a>
         <a class="m-only" href="#" data-docelowo="/logowanie">Wejście na pokład</a>
@@ -358,7 +378,7 @@
           <h3 class="hd-title">72 poziomy świadomości, reinkarnacja i&nbsp;ludzkie możliwości</h3>
           <p>Teorie Tańculi, odcinek 14. Rozmowa o&nbsp;poziomach świadomości, reinkarnacji i&nbsp;granicach ludzkich możliwości.</p>
           <p class="more-video">Też w&nbsp;Nautilus HD: <a href="https://www.youtube.com/watch?v=66R4eGPjWLk">rozmowa z&nbsp;dr. Manuelem Sansem Segarrą</a></p>
-          <a class="btn btn-ghost" href="#" data-docelowo="/filmy">Wszystkie filmy Nautilus HD</a>
+          <a class="btn btn-ghost" href="index.html#hd">Wszystkie filmy Nautilus HD</a>
           <div class="audycje" id="audycje">
             <h3>Archiwalne audycje FN</h3>
             <ul>
@@ -483,7 +503,7 @@
             <li><span class="kind">film</span><a href="#" data-docelowo="/recenzje/moja-milosc-2016">„Moja miłość” (2016)</a></li>
             <li><span class="kind">film</span><a href="#" data-docelowo="/recenzje/dead-awake-2016">„Dead Awake” (2016) – paraliż senny czy nocna zmora?</a></li>
           </ul>
-          <a class="more-link" href="#" data-docelowo="/recenzje">Wszystkie recenzje</a>
+          <a class="more-link" href="index.html#recenzje">Wszystkie recenzje</a>
         </aside>
         </div>
       </div>
@@ -525,7 +545,7 @@
 <a class="pin fresh" href="#" data-docelowo="/fn24/ufo-nad-suwalkami"><g transform="translate(589.9 154.0) scale(1.35)"><circle class="ring" r="13"/><circle r="6.5"/><path d="M-11 0H-4M4 0H11M0 -11V-4M0 4V11"/></g><text x="569.9" y="161.0" text-anchor="end">Suwałki – zgłoszenie czytelnika</text></a>
 <a class="pin home" href="o-fundacji.html"><g transform="translate(471.7 341.0) scale(1.35)"><rect x="-6" y="-6" width="12" height="12" transform="rotate(45)"/></g><text x="471.7" y="375.0" text-anchor="middle">Warszawa – baza fundacji</text></a>
 </svg>
-          <figcaption>Fragment mapy zjawisk X-Files ze stołu nawigacyjnego. Pełna mapa ma setki punktów. <a href="#" data-docelowo="/mapa-zjawisk">Otwórz mapę zjawisk</a></figcaption>
+          <figcaption>Fragment mapy zjawisk X-Files ze stołu nawigacyjnego. Pełna mapa ma setki punktów. <a href="index.html#mapa">Otwórz mapę zjawisk</a></figcaption>
         </figure>
       </div>
     </section>
@@ -659,7 +679,7 @@
       <p><strong>Fundacja NAUTILUS</strong><br>ul. Kąkolowa 12, 04-848 Warszawa<br>KRS 0000245086, REGON 140335410<br>Prezes Zarządu: Robert Bernatowicz</p>
     </div>
     <nav aria-label="Serwis">
-      <ul><li><a href="o-fundacji.html">O fundacji</a></li><li><a href="#" data-docelowo="/zaloga">Załoga</a></li><li><a href="#" data-docelowo="/filmy">Filmy i&nbsp;Nautilus HD</a></li><li><a href="#" data-docelowo="/recenzje">Recenzje</a></li><li><a href="#" data-docelowo="/szalupa-ratunkowa">Szalupa ratunkowa</a></li></ul>
+      <ul><li><a href="o-fundacji.html">O fundacji</a></li><li><a href="#" data-docelowo="/zaloga">Załoga</a></li><li><a href="index.html#hd">Filmy i&nbsp;Nautilus HD</a></li><li><a href="index.html#recenzje">Recenzje</a></li><li><a href="index.html#szalupa">Szalupa ratunkowa</a></li></ul>
     </nav>
     <nav aria-label="Media społecznościowe">
       <ul><li><a href="https://www.youtube.com/user/NautilusFundacja" rel="me">YouTube</a></li><li><a href="https://www.facebook.com/BazaFN" rel="me">Facebook</a></li><li><a href="https://www.instagram.com/fundacja_nautilus" rel="me">Instagram</a></li><li><a href="https://tiktok.com/@fundacjanautilus" rel="me">TikTok</a></li><li><a href="https://nautilus.org.pl/rss">RSS</a></li></ul>
