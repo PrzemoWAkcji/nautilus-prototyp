@@ -509,7 +509,8 @@ a:hover .porthole .glass img,.porthole:hover .glass img{transform:scale(1.18)}
 .chip[aria-pressed="true"] span{color:#3d3220}
 .filter-note{min-height:1.4em;margin:0 0 1.2rem;font:400 .9rem var(--sans);color:var(--foam-dim)}
 #najnowsze{padding-top:clamp(1.5rem,3vw,2.5rem);padding-bottom:clamp(3rem,6vw,4.5rem)}
-#wszystkie{padding-top:clamp(2.5rem,5vw,4rem)}
+#wszystkie{padding-top:clamp(2rem,4vw,3rem)}
+.page-head-compact{padding-bottom:clamp(1.5rem,3vw,2.5rem)}
 #wszystkie .toolbar h2{font-size:clamp(1.6rem,1.3rem + 1vw,2.2rem);margin:0;color:var(--foam)}
 .list-wrap{display:grid;grid-template-columns:minmax(0,1fr) 17rem;gap:clamp(2rem,4vw,3.5rem);align-items:start}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(15.5rem,1fr));gap:clamp(1.8rem,3vw,2.6rem) clamp(1.4rem,2.5vw,2rem)}
