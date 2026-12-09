@@ -311,6 +311,28 @@
     }));
   }
 
+
+  /* ——— Echosonda (ankieta) – w prototypie głos liczy się tylko lokalnie ——— */
+  const poll = $('#poll');
+  if (poll) {
+    const inputs = $$('input', poll), total = $('#poll-total');
+    const show = () => {
+      const sum = inputs.reduce((a, i) => a + +i.dataset.v, 0);
+      inputs.forEach(i => { const v = +i.dataset.v, lab = i.closest('label'); lab.style.setProperty('--p', (v / sum * 100).toFixed(1) + '%'); lab.querySelector('b').textContent = Math.round(v / sum * 100) + '%'; });
+      total.textContent = sum;
+    };
+    poll.addEventListener('submit', e => {
+      e.preventDefault();
+      const sel = inputs.find(i => i.checked);
+      if (!sel) { inputs[0].focus(); return; }
+      sel.dataset.v = +sel.dataset.v + 1;
+      inputs.forEach(i => i.disabled = true);
+      poll.classList.add('done');
+      const btn = $('button', poll); btn.textContent = 'Sygnał odebrany'; btn.disabled = true;
+      show();
+    });
+  }
+
   /* ——— Kopiowanie numeru konta / linku ——— */
   $$('.copy-btn').forEach(btn => btn.addEventListener('click', async () => {
     const label = btn.textContent;

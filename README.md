@@ -47,3 +47,16 @@ Po uwadze Przemka („bez życia”) strona przebudowana wokół podróży okrę
 - **Mapa zjawisk** (09.12.2026, wersja 2): stylizowana mapa nawigacyjna na papierze z dokładnymi granicami Polski i województw (dane: ppatrzyk/polska-geojson, uproszczone przez shapely). Ma siatkę współrzędnych, różę wiatrów i trasy z bazy fundacji. Plik generuje `mapa.py` (w narzędziach poza repo) do `src/_mapa.svg`, a build wstawia go przez `{{MAPA}}`. Na WordPressie punkty powinny pochodzić z bazy zgłoszeń.
 - **Podstrona Artykuły** (`src/artykuly.html`, adres docelowy /artykuly, 09.12.2026). Zawiera 12 najnowszych prawdziwych artykułów ze starej strony: tytuły, zajawki, daty, liczby odczytów i zdjęcia (WebP w img/). Strona generuje się skryptem `gen_artykuly.py` (narzędzia poza repo). Ma wyszukiwarkę, główny tekst i dwa boczne, filtr działów (JS, działa w obrębie bieżącej strony), ranking „Najczęściej czytane” według odczytów i stronicowanie 1/335. **Przypisanie artykułów do działów jest robocze**: stara strona nie pokazuje kategorii przy artykule, więc trzeba je potwierdzić z fundacją.
 - Wskaźnik głębokości ma podziałkę liczoną od maksymalnej głębokości danej strony. Wcześniej na krótszych podstronach etykiety się nakładały.
+- **Kolejność strony głównej jak na starej stronie** (09.12.2026). Stara strona miała u góry pokaz slajdów w kolejności: Artykuł → XXI Piętro → Dziennik pokładowy → Nautilus HD → Zdjęcie dnia → FN24 → Pytania do FN. Pod nim były artykuły, a w bocznej kolumnie Echosonda, Film FN, Audycje, Recenzje i Szalupa. Nowa kolejność głębokości:
+  - 50 m: artykuły
+  - 120 m: XXI Piętro
+  - 200 m: Dziennik
+  - 350 m: Nautilus HD z archiwalnymi audycjami
+  - 500 m: FN24 i zdjęcie dnia
+  - 800 m: Pytania do FN i Echosonda (ankieta nr 473 z prawdziwymi wynikami; w prototypie głos liczy się tylko lokalnie)
+  - 1000 m: Szalupa ratunkowa i Recenzje FN
+  - 1800 m: Projekty i mapa
+  - 2500 m: Archiwum
+  - 3500 m: FAQ
+  - 4000 m: Kontakt i wsparcie
+- Pominięte celowo: lewe drzewo ponad 150 kategorii (zastępuje je sonar archiwum i strona Artykuły), blok „Najnowsze w serwisie” (dubluje sekcje) oraz Kajuta załogi (do ustalenia z fundacją).
