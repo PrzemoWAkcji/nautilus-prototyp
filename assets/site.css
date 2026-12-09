@@ -92,7 +92,7 @@ p{margin:0 0 1em}
 .hero h1 .ln:nth-child(2) > span{animation-delay:.15s}
 .hero h1 .ln:nth-child(3) > span{animation-delay:.3s}
 @keyframes rise{from{transform:translateY(105%);filter:blur(6px)}to{transform:none;filter:none}}
-.moon{position:absolute;right:clamp(1.5rem,7vw,9rem);top:clamp(5.5rem,12vh,8rem);width:clamp(90px,11vw,160px);text-align:center;font:400 .85rem/1.3 var(--sans);color:var(--foam-dim);z-index:1;animation:fadein 2.4s .4s both}
+.moon{position:absolute;right:clamp(1.5rem,7vw,9rem);top:clamp(9.5rem,16vh,12rem);width:clamp(90px,11vw,160px);text-align:center;font:400 .85rem/1.3 var(--sans);color:var(--foam-dim);z-index:1;animation:fadein 2.4s .4s both}
 .moon svg{width:100%;height:auto;margin-bottom:.7rem;overflow:visible}
 @keyframes fadein{from{opacity:0}}
 .ufo{position:absolute;left:0;top:0;width:14px;height:14px;border-radius:50%;z-index:3;padding:0;border:0;background:radial-gradient(circle,#fff 0 25%,var(--glow) 45%,transparent 70%);box-shadow:0 0 18px 6px color-mix(in srgb,var(--glow) 55%,transparent);opacity:0;cursor:pointer;text-decoration:none}
