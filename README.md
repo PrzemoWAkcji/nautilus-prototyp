@@ -60,11 +60,5 @@ Po uwadze Przemka („bez życia”) strona przebudowana wokół podróży okrę
   - 3500 m: FAQ
   - 4000 m: Kontakt i wsparcie
 - Pominięte celowo: lewe drzewo ponad 150 kategorii (zastępuje je sonar archiwum i strona Artykuły), blok „Najnowsze w serwisie” (dubluje sekcje) oraz Kajuta załogi (do ustalenia z fundacją).
-- **Przekrój okrętu** (20 m, `#przekroj`, 09.12.2026): mapa wszystkich działów pod hasłem, odpowiednik zakładek slajdera ze starej strony. Działy są pogrupowane w 4 przedziały okrętu:
-  - Czytelnia: Artykuły, Dziennik, Szalupa, Recenzje
-  - Radiostacja: XXI Piętro, FN24, Zdjęcie dnia, Pytania do FN, Echosonda
-  - Kabina projekcyjna: Nautilus HD, Audycje
-  - Mostek: Projekty, Mapa zjawisk, Archiwum
-
-  Przy każdym dziale jest najnowszy wpis i skok do sekcji. Na telefonie przedziały są zwartymi kartami. Przycisk „Zanurz się” prowadzi teraz do przekroju.
+- **Przekrój okrętu** (sekcja z mapą działów na stronie głównej) był, ale go usunięto, bo dublował menu „Działy”.
 - **Menu „Działy”** (09.12.2026) na każdej podstronie: rozwijany panel z tymi samymi 4 przedziałami co przekrój okrętu. Zamyka się przez Esc, kliknięcie obok lub wybór linku, a na telefonie rozwija się w menu. Główne menu skrócone do: Działy, Artykuły, Historie czytelników, Filmy, O fundacji, Kontakt. W prototypie działy bez własnej podstrony prowadzą do swojej sekcji na stronie głównej (mapowanie w `build.py`).
