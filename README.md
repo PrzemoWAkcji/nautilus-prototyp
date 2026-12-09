@@ -44,3 +44,4 @@ Po uwadze Przemka („bez życia”) strona przebudowana wokół podróży okrę
   - „**Zapamiętajcie ten numer!**” pod numerem telefonu.
   - W nagłówku: **Wejście na pokład** (logowanie) i link **English**.
 - Lighthouse mobile, strona główna: Perf 98, A11y 100, BP 100. SEO 69 wynika tylko z noindex prototypu.
+- **Mapa zjawisk** (09.12.2026, wersja 2): stylizowana mapa nawigacyjna na papierze z dokładnymi granicami Polski i województw (dane: ppatrzyk/polska-geojson, uproszczone przez shapely). Ma siatkę współrzędnych, różę wiatrów i trasy z bazy fundacji. Plik generuje `mapa.py` (w narzędziach poza repo) do `src/_mapa.svg`, a build wstawia go przez `{{MAPA}}`. Na WordPressie punkty powinny pochodzić z bazy zgłoszeń.

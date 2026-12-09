@@ -421,7 +421,7 @@ a:hover .porthole .glass img,.porthole:hover .glass img{transform:scale(1.18)}
 .more-video{color:var(--foam-dim);margin:1rem 0 1.6rem}
 
 /* ——— Projekty i mapa (1800 m) ——— */
-.proj-wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2rem,5vw,4.5rem);align-items:start}
+.proj-wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(2rem,5vw,4.5rem);align-items:start}
 .projects{list-style:none;margin:0;padding:0}
 .projects li{padding:1rem 0;border-top:1px solid color-mix(in srgb,var(--foam) 14%,transparent);display:grid;gap:.25rem}
 .projects li:last-child{border-bottom:1px solid color-mix(in srgb,var(--foam) 14%,transparent)}
@@ -429,21 +429,32 @@ a:hover .porthole .glass img,.porthole:hover .glass img{transform:scale(1.18)}
 .projects a:hover{color:var(--brass-soft)}
 .projects span{color:var(--foam-dim);font-size:.95rem}
 .xmap{margin:0}
-.xmap-canvas{position:relative;aspect-ratio:260/245;max-width:32rem;padding:0;background:radial-gradient(circle at 60% 45%,rgba(127,240,216,.08),transparent 70%);border:1px solid color-mix(in srgb,var(--glow) 25%,transparent);border-radius:12px}
-.xmap svg{position:absolute;inset:0;width:100%;height:100%}
-.xmap .pl{fill:rgba(127,240,216,.07);stroke:color-mix(in srgb,var(--glow) 70%,transparent);stroke-width:1.2;stroke-linejoin:round}
-.xmap .grat{stroke:rgba(127,240,216,.09);stroke-width:.6;fill:none}
-.pin{position:absolute;left:var(--x);top:var(--y);width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:var(--brass);box-shadow:0 0 0 3px rgba(212,176,106,.25);text-decoration:none}
-.pin::before{content:"";position:absolute;inset:-6px;border-radius:50%;border:1px solid var(--brass);animation:ping 2.8s ease-out infinite;opacity:0}
-.pin.fresh{background:var(--glow);box-shadow:0 0 0 3px rgba(127,240,216,.25)}
-.pin.fresh::before{border-color:var(--glow)}
-.pin.home{background:var(--foam);box-shadow:none}
-.pin.home::before{display:none}
-.pin span{position:absolute;left:50%;bottom:calc(100% + 7px);transform:translateX(-50%);white-space:nowrap;font:600 .74rem/1.2 var(--sans);color:var(--foam);background:rgba(4,14,21,.82);border:1px solid color-mix(in srgb,var(--foam) 18%,transparent);padding:.2rem .45rem;border-radius:6px;pointer-events:none;transition:border-color .2s,color .2s}
-.pin:hover span,.pin:focus-visible span{border-color:var(--brass);color:var(--brass-soft)}
-.pin.east span{left:auto;right:-4px;transform:none}
-.pin:focus-visible{outline:2px solid var(--glow);outline-offset:4px}
-@keyframes ping{0%{transform:scale(.6);opacity:.9}100%{transform:scale(2.4);opacity:0}}
+.chart{display:block;width:100%;height:auto;border-radius:4px;background:radial-gradient(ellipse at 30% 25%,#f6efdd,#e9dcbf 70%,#d9c7a2);box-shadow:0 0 0 1px #8a6a2c,0 18px 40px rgba(0,0,0,.5);transform:rotate(-.6deg)}
+.chart .frame{fill:none;stroke:#7a5d2a;stroke-width:2.5}
+.chart .frame.thin{stroke-width:.8}
+.chart .grat path{stroke:#9b8458;stroke-width:.6;stroke-dasharray:2 4}
+.chart .grat text{font:italic 400 15px var(--serif);fill:#7b6845}
+.chart .sea{font:italic 400 24px var(--serif);fill:#4f6f78;letter-spacing:.12em}
+.chart .land{fill:#e2d3b0;stroke:none}
+.chart .voiv{fill:none;stroke:#a8916a;stroke-width:.9;stroke-linejoin:round}
+.chart .coast{fill:none;stroke:#3a2d17;stroke-width:2.2;stroke-linejoin:round;filter:drop-shadow(0 0 3px rgba(58,45,23,.25))}
+.chart .routes path{stroke:#8f2f22;stroke-width:1.4;stroke-dasharray:6 6;fill:none;animation:route 2.4s linear infinite}
+@keyframes route{to{stroke-dashoffset:-24}}
+.chart .rose circle{fill:none;stroke:#7a5d2a;stroke-width:1}
+.chart .rose .ray{fill:#efe6d2;stroke:#5a4520;stroke-width:.8}
+.chart .rose .ray.dark{fill:#7a5d2a}
+.chart .rose text{font:700 15px var(--serif);fill:#3a2d17}
+.chart .pin{text-decoration:none;cursor:pointer}
+.chart .pin circle{fill:#b8402c;stroke:#3a2d17;stroke-width:1.2}
+.chart .pin .ring{fill:none;stroke:#b8402c;stroke-width:1.4;transform-box:fill-box;transform-origin:center;animation:ring 2.8s ease-out infinite}
+.chart .pin path{stroke:#3a2d17;stroke-width:1.4}
+.chart .pin.fresh circle{fill:#1f8f7a}
+.chart .pin.fresh .ring{stroke:#1f8f7a}
+.chart .pin.home rect{fill:#3a2d17}
+.chart .pin text{font:600 21px var(--sans);fill:#2a2113;paint-order:stroke;stroke:#efe4c8;stroke-width:4px;stroke-linejoin:round}
+.chart .pin:hover text,.chart .pin:focus-visible text{fill:#8f2f22;text-decoration:underline}
+.chart .pin:focus-visible{outline:2px solid var(--glow);outline-offset:3px}
+@keyframes ring{0%{transform:scale(.5);opacity:1}100%{transform:scale(1.6);opacity:0}}
 .xmap figcaption{color:var(--foam-dim);font-size:.95rem;margin-top:.9rem;max-width:32rem}
 
 /* ——— Pytania do FN ——— */
@@ -490,7 +501,7 @@ a:hover .porthole .glass img,.porthole:hover .glass img{transform:scale(1.18)}
   .m-only{display:block}
   .hd-wrap,.proj-wrap{grid-template-columns:1fr}
   .daybar .quote footer{display:none}
-  .xmap-canvas{max-width:26rem}
+  .chart{max-width:30rem}
   .top .main-row{position:relative}
   .news-feature,.floor,.sonar-wrap,.log-wrap,.article-wrap,.form-wrap{grid-template-columns:1fr}
   .news-feature .porthole{max-width:20rem}
@@ -515,6 +526,8 @@ a:hover .porthole .glass img,.porthole:hover .glass img{transform:scale(1.18)}
   .dive{display:none}
   .lecture{grid-template-columns:1fr}
   .asked li{grid-template-columns:1fr;gap:.1rem}
+  .chart .pin text{font-size:25px}
+  .chart{transform:none}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
